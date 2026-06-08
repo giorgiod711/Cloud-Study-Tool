@@ -1,0 +1,16 @@
+# Development / generation files — not needed for the web app
+gen_questions.py
+questions-data.js
+index_backup.html
+
+# Source content text files
+*.txt
+Lesson Notes/
+
+# PDF reference files
+*.pdf
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
